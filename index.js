@@ -12,6 +12,10 @@ app.get('/', (req, res) => {
   });
 });
 
+app.get('/health', (req, res) => {
+	res.sendStatus(200);
+});
+
 // Endpoint 2: saludo personalizado - recibe un nombre por parámetro de ruta
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
