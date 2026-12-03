@@ -24,6 +24,13 @@ app.get('/api/saludo/:nombre', (req, res) => {
   });
 });
 
+app.get('/api/fecha', (req, res) => {
+  const fechaActual = new Date();
+  res.json({
+    fecha: fechaActual.toISOString()
+  });
+})
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });
